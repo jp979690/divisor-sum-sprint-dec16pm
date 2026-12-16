@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Divisor sum sprint: exact sigma(X) for up to 128 X < 2^62.
+"""
+Revision: README badges and bounty link added.
+Divisor sum sprint: exact sigma(X) for up to 128 X < 2^62.
 
 Small primes are trial-divided first (cheap for smooth inputs),
 deterministic Miller-Rabin for < 2^64 settles primality, and
